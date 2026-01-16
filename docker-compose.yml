@@ -1,0 +1,19 @@
+name: academic-frontend
+version: "3.8"
+
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        VITE_API_URL: ${VITE_API_URL:-http://localhost:8080/api}
+    container_name: academic-frontend
+    ports:
+      - "3000:80"
+    networks:
+      - academic-network
+
+networks:
+  academic-network:
+    driver: bridge
