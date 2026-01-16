@@ -17,7 +17,7 @@ Aplicación frontend moderna y responsiva que consume la API del backend para ad
 
 - **React**: 18
 - **TypeScript**: Lenguaje principal
-- **Vite**: Herramienta de construcción (Build tool)
+- **Vite**: Herramienta de construcción
 - **Axios**: Cliente HTTP para peticiones a la API
 - **React Router**: Gestión de navegación
 - **Docker**: Contenedorización
